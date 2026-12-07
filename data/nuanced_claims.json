@@ -1,0 +1,98 @@
+[
+  {
+    "claim": "The Vendor is prohibited from disclosing Confidential Information to third parties.",
+    "gold_label": "Partially Supported / Conditional",
+    "doc_id": "nda007",
+    "dataset_hypothesis_id": null,
+    "evidence": "Vendor shall restrict disclosure of such CONFIDENTIAL INFORMATION to its employees with a need to know (and advise such employees of the obligations assumed herein), and shall not disclose such CONFIDENTIAL INFORMATION to any third party without prior written approval of the State.",
+    "source": "group-authored nuanced claim (exception: prior written approval of the State & exclusions)"
+  },
+  {
+    "claim": "EFCA is barred from making any commercial use of the Confidential Information.",
+    "gold_label": "Partially Supported / Conditional",
+    "doc_id": "nda008",
+    "dataset_hypothesis_id": null,
+    "evidence": "4.1.2 make no commercial use of the same or any part thereof without the prior written consent of the disclosing party.",
+    "source": "group-authored nuanced claim (exception: prior written consent of disclosing party)"
+  },
+  {
+    "claim": "The Buyer is prohibited from contacting the Seller's employees, suppliers, or customers.",
+    "gold_label": "Partially Supported / Conditional",
+    "doc_id": "nda012",
+    "dataset_hypothesis_id": null,
+    "evidence": "Buyer shall not contact the Seller or any other individual or entity associated with Seller or the Business including, without limitation, landlords, employees, suppliers or customers except upon the prior written consent of Seller.",
+    "source": "group-authored nuanced claim (exception: prior written consent of Seller)"
+  },
+  {
+    "claim": "The Recipient may freely disclose Confidential Information when required by law or a governmental proceeding.",
+    "gold_label": "Partially Supported / Conditional",
+    "doc_id": "nda014",
+    "dataset_hypothesis_id": null,
+    "evidence": "It shall not be a breach of this Agreement for the Recipient to disclose Confidential Information if required to do so under law or in a judicial, arbitral, or governmental proceeding or investigation, provided, (i) the Disclosing Party has been given reasonable prior notice to allow it the option to take actions to protect its interest and Recipient shall cooperate with any reasonable requests of the Disclosing Party in connection thereof, including any protective orders or other safeguards sought by the Disclosing Party; and (ii) the Recipient only discloses that portion of the Confidential Information (with a full copy to the Disclosing Party) required to be disclosed and shall preserve the confidentiality of all other Confidential Information.",
+    "source": "group-authored nuanced claim (preconditions: prior notice, cooperation, minimum disclosure + full copy)"
+  },
+  {
+    "claim": "Upon written request, the receiving Party must return all Proprietary Information.",
+    "gold_label": "Partially Supported / Conditional",
+    "doc_id": "nda017",
+    "dataset_hypothesis_id": null,
+    "evidence": "8. Upon written request of a Party who has disclosed Proprietary Information to a receiving Party, the receiving Party shall promptly return all Proprietary Information except that one copy may be retained by legal counsel of the receiving Party as evidence of what was disclosed.",
+    "source": "group-authored nuanced claim (carve-out: legal counsel may retain 1 copy as evidence)"
+  },
+  {
+    "claim": "A Visitor is prohibited from removing documents or equipment from Hydranautics' premises.",
+    "gold_label": "Partially Supported / Conditional",
+    "doc_id": "nda021",
+    "dataset_hypothesis_id": null,
+    "evidence": "4. Visitor agrees he/she will not remove any document, equipment or other materials from the premises without Hydranautics’ written consent.",
+    "source": "group-authored nuanced claim (exception: Hydranautics' written consent)"
+  },
+  {
+    "claim": "Both the 1st Party and the 2nd Party are bound by the confidentiality obligations in Section V of the Agreement.",
+    "gold_label": "Partially Supported / Conditional",
+    "doc_id": "nda022",
+    "dataset_hypothesis_id": null,
+    "evidence": "V. OBLIGATIONS. The obligations of the Parties shall be to hold and maintain the Confidential Information in the strictest of confidence at all times... This Section shall not apply to the 1st Party if this Agreement is Unilateral as marked in Section II.",
+    "source": "group-authored nuanced claim (conditional on Mutual vs Unilateral checkbox in Section II)"
+  },
+  {
+    "claim": "Furtwangen University is required to treat a submitted graded assessment as protected confidential material.",
+    "gold_label": "Partially Supported / Conditional",
+    "doc_id": "nda027",
+    "dataset_hypothesis_id": null,
+    "evidence": "§ 3 Graded Assessment: The graded assessment submitted is not confidential information. Where the author has clearly marked the graded assessment’s cover page with a lock flag (“Sperrvermerk”), the university, following the completion of the assessment procedure, will store the work in a proper and protected place.",
+    "source": "group-authored nuanced claim (conditional on Sperrvermerk lock flag on cover page)"
+  },
+  {
+    "claim": "The Vendor may disclose Confidential Information received from Grindrod SA to third parties.",
+    "gold_label": "Partially Supported / Conditional",
+    "doc_id": "nda029",
+    "dataset_hypothesis_id": null,
+    "evidence": "3.3. not to disclose such Confidential Information to any person without the prior written authorization from Grindrod SA",
+    "source": "group-authored nuanced claim (condition: prior written authorization from Grindrod SA)"
+  },
+  {
+    "claim": "The Agreement grants HALO's Recipient rights to use HALO's patents and Confidential Information.",
+    "gold_label": "Partially Supported / Conditional",
+    "doc_id": "nda030",
+    "dataset_hypothesis_id": null,
+    "evidence": "5. NO LICENSE OR PATENT RIGHTS. Nothing contained in this Agreement shall be construed as granting any license or right to RECIPIENT by HALO under any patent of the United States or a foreign country or otherwise (except for the evaluation purposes indicated above).",
+    "source": "group-authored nuanced claim (exception: limited to evaluation purposes only)"
+  },
+  {
+    "claim": "The Recipient may disclose Confidential Information to its employees and consultants.",
+    "gold_label": "Partially Supported / Conditional",
+    "doc_id": "nda033",
+    "dataset_hypothesis_id": null,
+    "evidence": "5. Confidential information shall not be disclosed to any employee, consultant or third party unless they have executed and agreed to be bound by the terms of the Agreement, and have been approved by Manitoba Housing.",
+    "source": "group-authored nuanced claim (dual conditions: executed agreement + Manitoba Housing approval)"
+  },
+  {
+    "claim": "Technologies communicated orally by the University of Rochester are automatically protected as Confidential Information.",
+    "gold_label": "Partially Supported / Conditional",
+    "doc_id": "nda034",
+    "dataset_hypothesis_id": null,
+    "evidence": "1. Confidential Information means: ... (ii) technologies communicated orally or visually to COMPANY by ROCHESTER, if it is reduced to writing or other tangible form by ROCHESTER on or before the date thirty days after the date of such communication, marked confidential, and promptly delivered to COMPANY.",
+    "source": "group-authored nuanced claim (30-day written reduction, marking, and delivery conditions)"
+  }
+]

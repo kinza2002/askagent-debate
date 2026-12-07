@@ -1,0 +1,322 @@
+[
+  {
+    "claim": "Some obligations of Agreement may survive termination of Agreement.",
+    "gold_label": "Supported",
+    "doc_id": "nda035",
+    "dataset_hypothesis_id": "nda-19",
+    "evidence": "Termination or expiration of this Agreement shall not relieve the Board Member of any obligation with respect to the Confidential Information disclosed or developed hereunder prior to termination.",
+    "source": "ContractNLI annotation_sets[0]"
+  },
+  {
+    "claim": "Receiving Party may acquire information similar to Confidential Information from a third party.",
+    "gold_label": "Supported",
+    "doc_id": "nda000",
+    "dataset_hypothesis_id": "nda-13",
+    "evidence": "The Recipient shall not be precluded from disclosing the Confidential Information that is (i) obtained by the Recipient without restriction from a third party who is not in breach of any obligation as to confidentiality to the owner of such Confidential Information or any other person, or",
+    "source": "ContractNLI annotation_sets[0]"
+  },
+  {
+    "claim": "Agreement shall not grant Receiving Party any right to Confidential Information.",
+    "gold_label": "Supported",
+    "doc_id": "nda002",
+    "dataset_hypothesis_id": "nda-15",
+    "evidence": "This Agreement is not intended to create any right in or obligation of any Participating Entity or third party other than those expressly stated herein.",
+    "source": "ContractNLI annotation_sets[0]"
+  },
+  {
+    "claim": "Receiving Party may share some Confidential Information with some third-parties (including consultants, agents and professional advisors).",
+    "gold_label": "Supported",
+    "doc_id": "nda039",
+    "dataset_hypothesis_id": "nda-7",
+    "evidence": "Except as described elsewhere in this Agreement, the Recipient and those of its employees, officers, agents and affiliates permitted access hereunder will hold the Confidential Information in confidence and will take all necessary steps to pre-serve the confidential and proprietary nature of the Confidential Information. Without limiting the foregoing, the Recipient (1) will not disclose any Confidential Information to persons within its organization who do not have a need to know in order for the Recipient to engage in the Purpose; (2) will not disclose any Confidential Information to any person outside of its organization unless such person has a need to know in order for the Recipient to engage in the Purpose, and such person is bound by fiduci-ary or contractual duties of confidentiality to the Recipient that are at least as stringent as those contained in this Agreement;",
+    "source": "ContractNLI annotation_sets[0]"
+  },
+  {
+    "claim": "Agreement shall not grant Receiving Party any right to Confidential Information.",
+    "gold_label": "Supported",
+    "doc_id": "nda037",
+    "dataset_hypothesis_id": "nda-15",
+    "evidence": "4.1 All Confidential Information shall remain the property of the Disclosing Party. Each party reserves all rights in its Confidential Information. No rights, including, but not limited to, intellectual property rights, in respect of a party's Confidential Information are granted to the other party and no obligations are imposed on the Disclosing Party other than those expressly stated in this Agreement.",
+    "source": "ContractNLI annotation_sets[0]"
+  },
+  {
+    "claim": "Receiving Party may create a copy of some Confidential Information in some circumstances.",
+    "gold_label": "Supported",
+    "doc_id": "nda016",
+    "dataset_hypothesis_id": "nda-17",
+    "evidence": "7. Neither this Agreement nor the supply of any information grants the Recipient any licence, interest or right in respect of any intellectual property rights of the Discloser except the right to copy the Confidential Information solely for the Purpose.",
+    "source": "ContractNLI annotation_sets[0]"
+  },
+  {
+    "claim": "Receiving Party shall destroy or return some Confidential Information upon the termination of Agreement.",
+    "gold_label": "Supported",
+    "doc_id": "nda033",
+    "dataset_hypothesis_id": "nda-16",
+    "evidence": "4. At the conclusion of any discussions or upon demand by Manitoba Housing, all confidential information or written notes taken shall be returned to Manitoba Housing.",
+    "source": "ContractNLI annotation_sets[0]"
+  },
+  {
+    "claim": "Agreement shall not grant Receiving Party any right to Confidential Information.",
+    "gold_label": "Supported",
+    "doc_id": "nda026",
+    "dataset_hypothesis_id": "nda-15",
+    "evidence": "Confidential Information is and at all times remains the property of GTC. Confidential Information disclosed in connection with any work performed for GTC may be used only as permitted by this Non-Disclosure Agreement, and GTC does not convey any proprietary right or license, whether implied or otherwise, except as may be expressly granted in this Non-Disclosure Agreement.",
+    "source": "ContractNLI annotation_sets[0]"
+  },
+  {
+    "claim": "Receiving Party may share some Confidential Information with some of Receiving Party's employees.",
+    "gold_label": "Supported",
+    "doc_id": "nda035",
+    "dataset_hypothesis_id": "nda-5",
+    "evidence": "2. The Board Member agrees to restrict dissemination of Confidential Information to those persons employed by the Board Member (or the Board Member’s employer) who require access to the Confidential Information so as to assist the Board Member in carrying out his or her duties to the HNBA and then only if such personnel has a clear understanding of the confidentiality obligations imposed by this agreement and also agrees to maintain the confidentiality of the Confidential Information in accordance with the terms hereof by signing this Agreement before any Confidential Information is disclosed.",
+    "source": "ContractNLI annotation_sets[0]"
+  },
+  {
+    "claim": "Confidential Information shall only include technical information.",
+    "gold_label": "Refuted",
+    "doc_id": "nda032",
+    "dataset_hypothesis_id": "nda-2",
+    "evidence": "In this agreement, Confidential Information means confidential information disclosed by the Discloser to the Recipient, including information relating to its business, operations, products, customers or plans, but excluding any information that is or becomes generally available to the public, was already lawfully in the possession of the Recipient, or is developed by the Recipient independently of any disclosure by the Discloser.",
+    "source": "ContractNLI annotation_sets[0]"
+  },
+  {
+    "claim": "All Confidential Information shall be expressly identified by the Disclosing Party.",
+    "gold_label": "Refuted",
+    "doc_id": "nda037",
+    "dataset_hypothesis_id": "nda-1",
+    "evidence": "Confidential Information means all confidential information (however recorded, preserved or disclosed) disclosed by a party or its Representatives to the other party and that party's Representatives including but not limited to: (c) Any information that would be regarded as confidential by a reasonable business person relating to:",
+    "source": "ContractNLI annotation_sets[0]"
+  },
+  {
+    "claim": "Confidential Information shall only include technical information.",
+    "gold_label": "Refuted",
+    "doc_id": "nda020",
+    "dataset_hypothesis_id": "nda-2",
+    "evidence": "“Confidential Information” means, in respect to each Party: (b) all confidential matters of such Party including, without limitation, technical know-how, trade secrets, technical data, new product strategy, new products or processes, analysis, compilations, concepts, technical processes, formulae, recipes, specifications, inventions, research projects, customer lists, pricing, pricing policies, operational methods, financial information, marketing information and other business affairs; (c) any information of a confidential nature concerning such Party’s customers, suppliers or employees; and",
+    "source": "ContractNLI annotation_sets[0]"
+  },
+  {
+    "claim": "Receiving Party may create a copy of some Confidential Information in some circumstances.",
+    "gold_label": "Refuted",
+    "doc_id": "nda024",
+    "dataset_hypothesis_id": "nda-17",
+    "evidence": "Upon PHCS’ request, all Confidential Information (and all copies, extracts or other reproductions in whole or in part thereof), whether in writing or stored or maintained in or by electronic, magnetic or other means, media or devices, shall be returned or destroyed (such destruction to be certified in writing) by an authorized officer and not retained in any form or for any reason.",
+    "source": "ContractNLI annotation_sets[0]"
+  },
+  {
+    "claim": "Confidential Information shall only include technical information.",
+    "gold_label": "Refuted",
+    "doc_id": "nda037",
+    "dataset_hypothesis_id": "nda-2",
+    "evidence": "Confidential Information means all confidential information (however recorded, preserved or disclosed) disclosed by a party or its Representatives to the other party and that party's Representatives including but not limited to: (c) Any information that would be regarded as confidential by a reasonable business person relating to: (i) The business, affairs, customers, clients, suppliers, plans, intentions, or market opportunities of the Disclosing Party; and (ii) The operations, processes, product information, know-how, designs, trade secrets or software of the Disclosing Party; and",
+    "source": "ContractNLI annotation_sets[0]"
+  },
+  {
+    "claim": "All Confidential Information shall be expressly identified by the Disclosing Party.",
+    "gold_label": "Refuted",
+    "doc_id": "nda031",
+    "dataset_hypothesis_id": "nda-1",
+    "evidence": "WHEREAS, the Company has expressed a willingness to furnish to Euler Hermes and its Affiliates certain confidential financial statements and other financial information relating to the affairs of the Company, whether submitted in oral, written, magnetic, electronic, or other form and regardless of whether expressly identified as confidential (“Confidential Information”).",
+    "source": "ContractNLI annotation_sets[0]"
+  },
+  {
+    "claim": "Receiving Party may retain some Confidential Information even after the return or destruction of Confidential Information.",
+    "gold_label": "Refuted",
+    "doc_id": "nda015",
+    "dataset_hypothesis_id": "nda-20",
+    "evidence": "7. The Recipient will, on request from the other party, return all copies and records of the Confidential Information disclosed by the other party to the Recipient and will not retain any copies or records of the Confidential Information disclosed by the other party.",
+    "source": "ContractNLI annotation_sets[0]"
+  },
+  {
+    "claim": "Confidential Information shall only include technical information.",
+    "gold_label": "Refuted",
+    "doc_id": "nda035",
+    "dataset_hypothesis_id": "nda-2",
+    "evidence": "1. The term “Confidential Information” shall include: (a) Any information, whether in oral, written, graphic, electronic, machine readable or any other form, that is provided to the Board Member by or on behalf of the HNBA in connection with the Board Member’s performance of his or her duties as an HNBA Board Member and that is not otherwise readily available to the public, including membership lists, financial reports, personnel evaluations, program plans and reports, memoranda, e-mail and communications related to HNBA business – whether originated by an HNBA member or not, and communications that may be protected by the Attorney-Client Privilege or the Attorney Work Product Doctrine; (c) Written and spoken information provided to the Board Member in the performance of his or her duty to evaluate prospective nominees for judicial or executive office who have requested the support of the HNBA, including but not limited to (1) completed questionnaires and any other data furnished by the candidate or third parties to the HNBA; (ii) confidential information gathered by the Board Member or told to the Board Member during any investigation or evaluation of any candidate being considered for endorsement; (iii) conversation, colloquy, deliberations, evaluations, and conclusions concerning a prospective nominee expressed during the evaluation or consideration of the candidates’ qualifications or endorsement request; and",
+    "source": "ContractNLI annotation_sets[0]"
+  },
+  {
+    "claim": "Receiving Party may create a copy of some Confidential Information in some circumstances.",
+    "gold_label": "Refuted",
+    "doc_id": "nda010",
+    "dataset_hypothesis_id": "nda-17",
+    "evidence": "8. The receiving Party shall not copy, reproduce, duplicate, publish, disclose, or otherwise make available any Confidential Information disclosed by the Transmitter, or any parts, or abstracts thereof to any third person, firm, corporation, partnership or entity in any form or manner whatsoever without the prior written approval of the Transmitter.",
+    "source": "ContractNLI annotation_sets[0]"
+  },
+  {
+    "claim": "Confidential Information shall only include technical information.",
+    "gold_label": "Refuted",
+    "doc_id": "nda033",
+    "dataset_hypothesis_id": "nda-2",
+    "evidence": "",
+    "source": "ContractNLI annotation_sets[0]"
+  },
+  {
+    "claim": "Receiving Party shall not disclose the fact that Agreement was agreed or negotiated.",
+    "gold_label": "Insufficient Information",
+    "doc_id": "nda036",
+    "dataset_hypothesis_id": "nda-10",
+    "evidence": "",
+    "source": "ContractNLI annotation_sets[0]"
+  },
+  {
+    "claim": "Receiving Party shall not solicit some of Disclosing Party's representatives.",
+    "gold_label": "Insufficient Information",
+    "doc_id": "nda003",
+    "dataset_hypothesis_id": "nda-18",
+    "evidence": "",
+    "source": "ContractNLI annotation_sets[0]"
+  },
+  {
+    "claim": "Receiving Party shall not reverse engineer any objects which embody Disclosing Party's Confidential Information.",
+    "gold_label": "Insufficient Information",
+    "doc_id": "nda003",
+    "dataset_hypothesis_id": "nda-11",
+    "evidence": "",
+    "source": "ContractNLI annotation_sets[0]"
+  },
+  {
+    "claim": "Receiving Party may acquire information similar to Confidential Information from a third party.",
+    "gold_label": "Insufficient Information",
+    "doc_id": "nda016",
+    "dataset_hypothesis_id": "nda-13",
+    "evidence": "",
+    "source": "ContractNLI annotation_sets[0]"
+  },
+  {
+    "claim": "Receiving Party shall destroy or return some Confidential Information upon the termination of Agreement.",
+    "gold_label": "Insufficient Information",
+    "doc_id": "nda015",
+    "dataset_hypothesis_id": "nda-16",
+    "evidence": "",
+    "source": "ContractNLI annotation_sets[0]"
+  },
+  {
+    "claim": "Receiving Party may acquire information similar to Confidential Information from a third party.",
+    "gold_label": "Insufficient Information",
+    "doc_id": "nda019",
+    "dataset_hypothesis_id": "nda-13",
+    "evidence": "",
+    "source": "ContractNLI annotation_sets[0]"
+  },
+  {
+    "claim": "Some obligations of Agreement may survive termination of Agreement.",
+    "gold_label": "Insufficient Information",
+    "doc_id": "nda028",
+    "dataset_hypothesis_id": "nda-19",
+    "evidence": "",
+    "source": "ContractNLI annotation_sets[0]"
+  },
+  {
+    "claim": "Some obligations of Agreement may survive termination of Agreement.",
+    "gold_label": "Supported",
+    "doc_id": "nda024",
+    "dataset_hypothesis_id": null,
+    "evidence": "The Recipient’s obligations of confidentiality and nondisclosure shall survive termination of PHCS’ business dealings with the Recipient.",
+    "source": "manual replacement, checked against corpus text"
+  },
+  {
+    "claim": "Receiving Party shall not disclose the fact that Agreement was agreed or negotiated.",
+    "gold_label": "Insufficient Information",
+    "doc_id": "nda001",
+    "dataset_hypothesis_id": null,
+    "evidence": "",
+    "source": "manual replacement, checked against corpus text (no matches for existence/negotiat)"
+  },
+  {
+    "claim": "The Vendor is prohibited from disclosing Confidential Information to third parties.",
+    "gold_label": "Partially Supported / Conditional",
+    "doc_id": "nda007",
+    "dataset_hypothesis_id": null,
+    "evidence": "Vendor shall restrict disclosure of such CONFIDENTIAL INFORMATION to its employees with a need to know (and advise such employees of the obligations assumed herein), and shall not disclose such CONFIDENTIAL INFORMATION to any third party without prior written approval of the State.",
+    "source": "group-authored nuanced claim (exception: prior written approval of the State & exclusions)"
+  },
+  {
+    "claim": "EFCA is barred from making any commercial use of the Confidential Information.",
+    "gold_label": "Partially Supported / Conditional",
+    "doc_id": "nda008",
+    "dataset_hypothesis_id": null,
+    "evidence": "4.1.2 make no commercial use of the same or any part thereof without the prior written consent of the disclosing party.",
+    "source": "group-authored nuanced claim (exception: prior written consent of disclosing party)"
+  },
+  {
+    "claim": "The Buyer is prohibited from contacting the Seller's employees, suppliers, or customers.",
+    "gold_label": "Partially Supported / Conditional",
+    "doc_id": "nda012",
+    "dataset_hypothesis_id": null,
+    "evidence": "Buyer shall not contact the Seller or any other individual or entity associated with Seller or the Business including, without limitation, landlords, employees, suppliers or customers except upon the prior written consent of Seller.",
+    "source": "group-authored nuanced claim (exception: prior written consent of Seller)"
+  },
+  {
+    "claim": "The Recipient may freely disclose Confidential Information when required by law or a governmental proceeding.",
+    "gold_label": "Partially Supported / Conditional",
+    "doc_id": "nda014",
+    "dataset_hypothesis_id": null,
+    "evidence": "It shall not be a breach of this Agreement for the Recipient to disclose Confidential Information if required to do so under law or in a judicial, arbitral, or governmental proceeding or investigation, provided, (i) the Disclosing Party has been given reasonable prior notice to allow it the option to take actions to protect its interest and Recipient shall cooperate with any reasonable requests of the Disclosing Party in connection thereof, including any protective orders or other safeguards sought by the Disclosing Party; and (ii) the Recipient only discloses that portion of the Confidential Information (with a full copy to the Disclosing Party) required to be disclosed and shall preserve the confidentiality of all other Confidential Information.",
+    "source": "group-authored nuanced claim (preconditions: prior notice, cooperation, minimum disclosure + full copy)"
+  },
+  {
+    "claim": "Upon written request, the receiving Party must return all Proprietary Information.",
+    "gold_label": "Partially Supported / Conditional",
+    "doc_id": "nda017",
+    "dataset_hypothesis_id": null,
+    "evidence": "8. Upon written request of a Party who has disclosed Proprietary Information to a receiving Party, the receiving Party shall promptly return all Proprietary Information except that one copy may be retained by legal counsel of the receiving Party as evidence of what was disclosed.",
+    "source": "group-authored nuanced claim (carve-out: legal counsel may retain 1 copy as evidence)"
+  },
+  {
+    "claim": "A Visitor is prohibited from removing documents or equipment from Hydranautics' premises.",
+    "gold_label": "Partially Supported / Conditional",
+    "doc_id": "nda021",
+    "dataset_hypothesis_id": null,
+    "evidence": "4. Visitor agrees he/she will not remove any document, equipment or other materials from the premises without Hydranautics’ written consent.",
+    "source": "group-authored nuanced claim (exception: Hydranautics' written consent)"
+  },
+  {
+    "claim": "Both the 1st Party and the 2nd Party are bound by the confidentiality obligations in Section V of the Agreement.",
+    "gold_label": "Partially Supported / Conditional",
+    "doc_id": "nda022",
+    "dataset_hypothesis_id": null,
+    "evidence": "V. OBLIGATIONS. The obligations of the Parties shall be to hold and maintain the Confidential Information in the strictest of confidence at all times... This Section shall not apply to the 1st Party if this Agreement is Unilateral as marked in Section II.",
+    "source": "group-authored nuanced claim (conditional on Mutual vs Unilateral checkbox in Section II)"
+  },
+  {
+    "claim": "Furtwangen University is required to treat a submitted graded assessment as protected confidential material.",
+    "gold_label": "Partially Supported / Conditional",
+    "doc_id": "nda027",
+    "dataset_hypothesis_id": null,
+    "evidence": "§ 3 Graded Assessment: The graded assessment submitted is not confidential information. Where the author has clearly marked the graded assessment’s cover page with a lock flag (“Sperrvermerk”), the university, following the completion of the assessment procedure, will store the work in a proper and protected place.",
+    "source": "group-authored nuanced claim (conditional on Sperrvermerk lock flag on cover page)"
+  },
+  {
+    "claim": "The Vendor may disclose Confidential Information received from Grindrod SA to third parties.",
+    "gold_label": "Partially Supported / Conditional",
+    "doc_id": "nda029",
+    "dataset_hypothesis_id": null,
+    "evidence": "3.3. not to disclose such Confidential Information to any person without the prior written authorization from Grindrod SA",
+    "source": "group-authored nuanced claim (condition: prior written authorization from Grindrod SA)"
+  },
+  {
+    "claim": "The Agreement grants HALO's Recipient rights to use HALO's patents and Confidential Information.",
+    "gold_label": "Partially Supported / Conditional",
+    "doc_id": "nda030",
+    "dataset_hypothesis_id": null,
+    "evidence": "5. NO LICENSE OR PATENT RIGHTS. Nothing contained in this Agreement shall be construed as granting any license or right to RECIPIENT by HALO under any patent of the United States or a foreign country or otherwise (except for the evaluation purposes indicated above).",
+    "source": "group-authored nuanced claim (exception: limited to evaluation purposes only)"
+  },
+  {
+    "claim": "The Recipient may disclose Confidential Information to its employees and consultants.",
+    "gold_label": "Partially Supported / Conditional",
+    "doc_id": "nda033",
+    "dataset_hypothesis_id": null,
+    "evidence": "5. Confidential information shall not be disclosed to any employee, consultant or third party unless they have executed and agreed to be bound by the terms of the Agreement, and have been approved by Manitoba Housing.",
+    "source": "group-authored nuanced claim (dual conditions: executed agreement + Manitoba Housing approval)"
+  },
+  {
+    "claim": "Technologies communicated orally by the University of Rochester are automatically protected as Confidential Information.",
+    "gold_label": "Partially Supported / Conditional",
+    "doc_id": "nda034",
+    "dataset_hypothesis_id": null,
+    "evidence": "1. Confidential Information means: ... (ii) technologies communicated orally or visually to COMPANY by ROCHESTER, if it is reduced to writing or other tangible form by ROCHESTER on or before the date thirty days after the date of such communication, marked confidential, and promptly delivered to COMPANY.",
+    "source": "group-authored nuanced claim (30-day written reduction, marking, and delivery conditions)"
+  }
+]

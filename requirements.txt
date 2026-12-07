@@ -1,0 +1,13 @@
+
+langgraph
+langchain-core
+langchain-community
+langchain-groq
+sentence-transformers
+faiss-cpu
+python-dotenv
+pydantic
+streamlit
+matplotlib
+seaborn
+numpy
